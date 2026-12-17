@@ -44,7 +44,8 @@ def render(recipe, url, path, k, twocol):
         s = fmt(q) if q is not None else ""
         if u: s += " " + (PL.get(u, u) if q > 1 else u)
         if i.get("metric"): s += " (%g %s)" % (i["metric"]["qty"], i["metric"]["unit"])
-        return s, i["name"] + (" (%s)" % i["note"] if i.get("note") else "")
+        nm = i["plural"] if (i.get("plural") and q is not None and q > 1 and not u) else i["name"]
+        return s, nm + (" (%s)" % i["note"] if i.get("note") else "")
     def makes_text(r):
         one = (r.get("yieldLabel") or "serving").strip()
         many = (r.get("yieldLabelPlural") or one + "s").strip()
