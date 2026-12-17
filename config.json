@@ -1,0 +1,14 @@
+{
+ "site_name": "Ollie's Kitchen",
+ "tagline": "Family recipes, holiday favorites, and make-ahead dishes for home.",
+ "base_url": "https://theshakeymutt.github.io/family-recipes",
+ "categories": [
+  "Breakfast & Brunch",
+  "Mains",
+  "Sides",
+  "Desserts",
+  "Holidays",
+  "Other"
+ ],
+ "add_recipe_email": "covekoala98+home@mail.grokbot.com"
+}

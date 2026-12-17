@@ -1,0 +1,27 @@
+{
+ "title": "Sausage, Egg & Hash Brown Casserole",
+ "category": "Breakfast & Brunch",
+ "tags": ["Christmas", "make-ahead"],
+ "baseServings": 12,
+ "equipment": "9x13 pan",
+ "ingredients": [
+  {"qty": 1, "unit": "lb", "name": "breakfast sausage", "note": "browned and drained"},
+  {"qty": 30, "unit": "oz", "name": "frozen shredded hash browns", "note": "1 bag, thawed"},
+  {"qty": 2, "unit": "cup", "name": "shredded cheddar"},
+  {"qty": 10, "unit": "", "name": "egg", "plural": "eggs"},
+  {"qty": 2, "unit": "cup", "name": "milk"},
+  {"qty": 1, "unit": "tsp", "name": "salt"},
+  {"qty": 0.5, "unit": "tsp", "name": "pepper"},
+  {"qty": 0.5, "unit": "tsp", "name": "dry mustard", "note": "optional"}
+ ],
+ "steps": [
+  {"title": "Night before: layer.", "detail": "Grease a 9x13 pan. Layer the hash browns, then the sausage, then the cheese."},
+  {"title": "Night before: add the eggs.", "detail": "Whisk the eggs, milk, salt, pepper, and dry mustard (if using) and pour it all over the layers. Cover and refrigerate overnight."},
+  {"title": "Morning: bake.", "detail": "Bake at 350°F for 55–65 minutes, until the middle is set and the top is golden."},
+  {"title": "Rest.", "detail": "Let it rest 10 minutes before cutting."}
+ ],
+ "notes": [
+  "Savory Christmas morning casserole you can prep the night before.",
+  "Bakes at 350°F, the same as the sweet casseroles. Put this one in first, then add the sweet casserole for its last baking time."
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "title": "Overnight Cinnamon Roll Casserole",
+ "category": "Breakfast & Brunch",
+ "tags": ["Christmas", "make-ahead"],
+ "baseServings": 12,
+ "equipment": "9x13 pan",
+ "ingredients": [
+  {"qty": 2, "unit": "", "name": "can refrigerated cinnamon rolls", "plural": "cans refrigerated cinnamon rolls", "note": "about 8 rolls each; save the icing"},
+  {"qty": 4, "unit": "", "name": "egg", "plural": "eggs"},
+  {"qty": 0.5, "unit": "cup", "name": "milk or half-and-half"},
+  {"qty": 0.25, "unit": "cup", "name": "maple syrup"},
+  {"qty": 2, "unit": "tsp", "name": "vanilla"},
+  {"qty": 1, "unit": "tsp", "name": "cinnamon"}
+ ],
+ "steps": [
+  {"title": "Night before: prepare the rolls.", "detail": "Grease a 9x13 pan. Cut each cinnamon roll into quarters and scatter the pieces in the pan."},
+  {"title": "Night before: add the egg mixture.", "detail": "Whisk the eggs, milk or half-and-half, maple syrup, vanilla, and cinnamon, and pour it over the roll pieces. Cover and refrigerate overnight."},
+  {"title": "Morning: warm up and preheat.", "detail": "Set the pan on the counter while the oven heats to 350°F."},
+  {"title": "Bake.", "detail": "Bake 30–35 minutes, until golden and set in the middle."},
+  {"title": "Finish.", "detail": "Drizzle the saved icing over the casserole while it is warm."}
+ ],
+ "notes": [
+  "Sweet Christmas morning casserole you can prep the night before.",
+  "Bakes at 350°F, the same as the Sausage, Egg & Hash Brown Casserole and the Overnight French Toast Casserole, so they can share the oven."
+ ]
+}

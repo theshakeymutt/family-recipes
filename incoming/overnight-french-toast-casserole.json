@@ -1,0 +1,31 @@
+{
+ "title": "Overnight French Toast Casserole with Pecan Crumble",
+ "category": "Breakfast & Brunch",
+ "tags": ["Christmas", "make-ahead"],
+ "baseServings": 12,
+ "equipment": "9x13 pan",
+ "ingredients": [
+  {"qty": 16, "unit": "oz", "name": "loaf French bread or brioche", "note": "cut into 1-inch cubes"},
+  {"qty": 8, "unit": "", "name": "egg", "plural": "eggs"},
+  {"qty": 2, "unit": "cup", "name": "milk"},
+  {"qty": 0.5, "unit": "cup", "name": "heavy cream"},
+  {"qty": 0.5, "unit": "cup", "name": "sugar"},
+  {"qty": 2, "unit": "tsp", "name": "vanilla"},
+  {"qty": 1, "unit": "tsp", "name": "cinnamon"},
+  {"qty": 0.5, "unit": "cup", "name": "cold butter", "note": "topping"},
+  {"qty": 0.75, "unit": "cup", "name": "brown sugar", "note": "topping"},
+  {"qty": 0.5, "unit": "cup", "name": "flour", "note": "topping"},
+  {"qty": 1, "unit": "tsp", "name": "cinnamon", "note": "topping"},
+  {"qty": 0.75, "unit": "cup", "name": "chopped pecans", "note": "topping; optional"}
+ ],
+ "steps": [
+  {"title": "Night before: soak the bread.", "detail": "Grease a 9x13 pan and spread the bread cubes in it. Whisk the eggs, milk, heavy cream, sugar, vanilla, and cinnamon, pour it evenly over the bread, and press down gently so every piece soaks some up. Cover and refrigerate overnight."},
+  {"title": "Night before: make the topping.", "detail": "Mix the cold butter, brown sugar, flour, cinnamon, and pecans with a fork until crumbly. Keep it in a separate covered bowl in the fridge."},
+  {"title": "Morning: top and bake.", "detail": "Heat the oven to 350°F and sprinkle the topping over the bread. Bake 45–50 minutes, until puffed and golden and the middle is set."},
+  {"title": "Serve.", "detail": "Serve with warm maple syrup and a dusting of powdered sugar."}
+ ],
+ "notes": [
+  "Sweet Christmas morning casserole you can prep the night before; it comes together in about 10 minutes.",
+  "Bakes at 350°F, the same as the Sausage, Egg & Hash Brown Casserole, so you can bake both together."
+ ]
+}
