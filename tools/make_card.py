@@ -34,9 +34,9 @@ def makes_text(r):
 def category_label(recipe):
     try:
         cfg = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config.json")))
-        cats = cfg.get("categories") or ["Breakfast & Brunch", "Mains", "Sides", "Desserts", "Holidays", "Other"]
+        cats = cfg.get("categories") or ["Soups", "Breakfast", "Dinner", "Sandwiches", "Salads", "Desserts", "Side Dishes", "Sauces/Dressings"]
     except Exception:
-        cats = ["Breakfast & Brunch", "Mains", "Sides", "Desserts", "Holidays", "Other"]
+        cats = ["Soups", "Breakfast", "Dinner", "Sandwiches", "Salads", "Desserts", "Side Dishes", "Sauces/Dressings"]
     c = (recipe.get("category") or "").strip().lower()
     for k in cats:
         if k.lower() == c: return k

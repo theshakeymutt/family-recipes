@@ -41,7 +41,7 @@ def qr_svg(url):
     return ('<svg viewBox="0 0 %d %d" role="img" aria-label="QR code that opens this recipe"><rect width="%d" height="%d" fill="#fff"/>'
             '<path d="%s" fill="#000"/></svg>' % (size, size, size, size, "".join(d)))
 
-DEFAULT_CATEGORIES = ["Breakfast & Brunch", "Mains", "Sides", "Desserts", "Holidays", "Other"]
+DEFAULT_CATEGORIES = ["Soups", "Breakfast", "Dinner", "Sandwiches", "Salads", "Desserts", "Side Dishes", "Sauces/Dressings"]
 
 def categories(cfg):
     return list(cfg.get("categories") or DEFAULT_CATEGORIES)

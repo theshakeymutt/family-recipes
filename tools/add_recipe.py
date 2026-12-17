@@ -15,6 +15,11 @@ def check(r):
         if not i.get("name") or "qty" not in i: sys.exit("Every ingredient needs 'name' and 'qty' (null for 'to taste'): %r" % i)
     for s in r["steps"]:
         if not s.get("title"): sys.exit("Every step needs 'title' and 'detail': %r" % s)
+    # There is no "Other" heading, so the category must be one of the configured headings.
+    cats = build.categories(json.load(open(os.path.join(ROOT, "config.json"))))
+    c = (r.get("category") or "").strip().lower()
+    if c not in [k.lower() for k in cats]:
+        sys.exit("Recipe category %r is not one of the headings. Use one of: %s" % (r.get("category"), ", ".join(cats)))
 
 def main():
     new = json.load(open(sys.argv[1])); check(new)

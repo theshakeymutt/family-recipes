@@ -18,8 +18,8 @@ Each recipe gets:
 Same shape as the restaurant site: `title`, `baseServings`, `ingredients` (qty number or null, unit tsp/tbsp/cup/lb/oz/clove or empty, optional `plural`, `note`, `metric`), `steps` ({title, detail}), optional `notes`, `equipment`, `time`, `category`, and `tags` (a list shown as badges and matched by search).
 
 ## Headings
-`config.json` "categories": Breakfast & Brunch, Mains, Sides, Desserts, Holidays, Other. Every heading always shows; an empty one says "No recipes yet".
-A recipe with no category, or one not in the list, goes under Other.
+`config.json` "categories": Soups, Breakfast, Dinner, Sandwiches, Salads, Desserts, Side Dishes, Sauces/Dressings (in that order). Every heading always shows; an empty one says "No recipes yet".
+There is no "Other" heading, so every recipe needs a `category` that is one of these headings (capital letters don't matter). `tools/add_recipe.py` (and so `tools/publish.sh`) refuses a recipe whose category is missing or not in the list, and says which headings are allowed.
 
 ## Add a recipe button
 `config.json` "add_recipe_email" sets the address for the "+ Add a recipe" mailto button (currently covekoala98+home@mail.grokbot.com). Set it to "" to remove the button. No email watching is set up for this site.
