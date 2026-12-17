@@ -3,17 +3,25 @@
   var UNIT_PLURAL = { cup: "cups", lb: "lbs", clove: "cloves" };
   var FR = ["", "1/8", "1/4", "3/8", "1/2", "5/8", "3/4", "7/8"];
 
+  // kitchen fractions a measured amount can be rounded to (plus whole numbers)
+  var MEASURED = [[0, ""], [1/8, "1/8"], [1/6, "1/6"], [1/4, "1/4"], [1/3, "1/3"], [3/8, "3/8"],
+                  [1/2, "1/2"], [5/8, "5/8"], [2/3, "2/3"], [3/4, "3/4"], [7/8, "7/8"], [1, ""]];
+  // counted items (eggs, cans, cloves): halves
+  var COUNTED = [[0, ""], [1/2, "1/2"], [1, ""]];
+
   function frac(v, perUnit) {
-    // measured amounts: use thirds when they are closer than eighths (e.g. 2/3 cup stays 2/3, not 5/8)
-    if (perUnit === 8) {
-      var e8 = Math.round(v * 8) / 8, t3 = Math.round(v * 3) / 3;
-      if (Math.abs(v - t3) < Math.abs(v - e8) - 1e-9) perUnit = 3;
+    var set = perUnit === 2 ? COUNTED : MEASURED;
+    var whole = Math.floor(v + 1e-9);
+    var rem = v - whole;
+    if (rem < 1e-9) rem = 0;
+    var best = set[0];
+    for (var i = 1; i < set.length; i++) {
+      // nearest; on a tie take the larger amount (round half up), so e.g. 1/16 stays 1/8 rather than becoming "a pinch"
+      if (Math.abs(rem - set[i][0]) <= Math.abs(rem - best[0]) + 1e-9) best = set[i];
     }
-    var parts = Math.round(v * perUnit);
-    var whole = Math.floor(parts / perUnit);
-    var rem = parts - whole * perUnit;
-    var f = rem === 0 ? "" : perUnit === 8 ? FR[rem] : perUnit === 3 ? rem + "/3" : "1/2";
-    if (whole === 0 && f === "") return "a pinch";
+    var f = best[1];
+    if (best[0] === 1) { whole += 1; f = ""; }
+    if (whole === 0 && f === "") return v > 0 ? "a pinch" : "0";
     if (whole === 0) return f;
     return f ? whole + " " + f : String(whole);
   }
